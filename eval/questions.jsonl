@@ -1,0 +1,78 @@
+{"id": "q01", "split": "dev", "kind": "fact", "question": "What is the humidity limit in FR-101?", "gold": ["SOP-HVAC-001#3"], "facts": ["35 to 50 %"]}
+{"id": "q02", "split": "dev", "kind": "fact", "question": "In what order do I switch on the air handlers?", "gold": ["SOP-HVAC-001#4"], "facts": ["AHU-01, then AHU-02, then AHU-03"]}
+{"id": "q03", "split": "dev", "kind": "fact", "question": "How quickly must a critical alarm be acknowledged?", "gold": ["SOP-BMS-002#2"], "facts": ["5 minutes"]}
+{"id": "q04", "split": "dev", "kind": "fact", "question": "What should I do if a chiller trips on low flow twice?", "gold": ["SOP-UTL-004#4"], "facts": ["service contractor"]}
+{"id": "q05", "split": "dev", "kind": "fact", "question": "How hot must the WFI loop be kept?", "gold": ["SOP-WFI-003#2"], "facts": ["80 °C"]}
+{"id": "q06", "split": "dev", "kind": "fact", "question": "What is the action limit for bacteria in purified water?", "gold": ["SOP-PW-005#5"], "facts": ["100 CFU per mL"]}
+{"id": "q07", "split": "dev", "kind": "fact", "question": "When do we replace a terminal HEPA filter because of pressure drop?", "gold": ["SOP-MNT-007#4"], "facts": ["450 Pa"]}
+{"id": "q08", "split": "dev", "kind": "fact", "question": "How long should I wait before opening a variable speed drive?", "gold": ["SOP-EHS-006#3"], "facts": ["10 minutes"]}
+{"id": "q09", "split": "dev", "kind": "fact", "question": "What is the deadline to close a major deviation?", "gold": ["SOP-QA-010#3"], "facts": ["30 calendar days"]}
+{"id": "q10", "split": "dev", "kind": "fact", "question": "How often do we calibrate conductivity meters?", "gold": ["SOP-CAL-009#1"], "facts": ["six months"]}
+{"id": "q11", "split": "dev", "kind": "fact", "question": "What does fault code F0001 on the drive mean?", "gold": ["MAN-AHU-100#2"], "facts": ["overcurrent"]}
+{"id": "q12", "split": "dev", "kind": "fact", "question": "How many people can be in the filling room during a fill?", "gold": ["SOP-GWN-011#4"], "facts": ["six people"]}
+{"id": "q13", "split": "dev", "kind": "unanswerable", "question": "What is the salary of a facilities engineer?"}
+{"id": "q14", "split": "dev", "kind": "unanswerable", "question": "Who won the football world cup in 2022?"}
+{"id": "q15", "split": "dev", "kind": "unanswerable", "question": "How do I start chiller CH-05?"}
+{"id": "q16", "split": "dev", "kind": "unanswerable", "question": "What is the compressed air dew point limit?"}
+{"id": "q17", "split": "dev", "kind": "unanswerable", "question": "How do I validate the autoclave load pattern?"}
+{"id": "q18", "split": "dev", "kind": "unanswerable", "question": "What is the capital of France?"}
+{"id": "q19", "split": "dev", "kind": "unanswerable", "question": "What is the shelf life of the finished product?"}
+{"id": "q20", "split": "dev", "kind": "unanswerable", "question": "How do I book annual leave?"}
+{"id": "q21", "split": "test", "kind": "fact", "question": "What temperature range is allowed in the Grade C preparation rooms?", "gold": ["SOP-HVAC-001#3"], "facts": ["18 to 23 °C"]}
+{"id": "q22", "split": "test", "kind": "fact", "question": "How many air changes per hour does the Grade B room need?", "gold": ["SOP-HVAC-001#3"], "facts": ["at least 40"]}
+{"id": "q23", "split": "test", "kind": "fact", "question": "How long can AHU-01 be off before the filling room must be cleaned?", "gold": ["SOP-HVAC-001#5"], "facts": ["15 minutes"]}
+{"id": "q24", "split": "test", "kind": "fact", "question": "Which rooms does AHU-02 serve?", "gold": ["SOP-HVAC-001#2"], "facts": ["PR-201", "PR-202"]}
+{"id": "q25", "split": "test", "kind": "fact", "question": "How cold must the chilled water be before I start an air handling unit?", "gold": ["SOP-HVAC-001#4"], "facts": ["8 °C"]}
+{"id": "q26", "split": "test", "kind": "fact", "question": "How long must a unit run before the room can be used?", "gold": ["SOP-HVAC-001#4"], "facts": ["30 minutes"]}
+{"id": "q27", "split": "test", "kind": "fact", "question": "At what room pressure does a critical alarm sound?", "gold": ["SOP-BMS-002#3"], "facts": ["10 Pa"]}
+{"id": "q28", "split": "test", "kind": "fact", "question": "What is the design pressure difference between rooms of different grade?", "gold": ["SOP-BMS-002#3"], "facts": ["15 Pa"]}
+{"id": "q29", "split": "test", "kind": "fact", "question": "Who has to approve switching off an alarm for maintenance?", "gold": ["SOP-BMS-002#5"], "facts": ["Facilities Duty Manager", "Quality Assurance"]}
+{"id": "q30", "split": "test", "kind": "fact", "question": "What counts as a nuisance alarm?", "gold": ["SOP-BMS-002#6"], "facts": ["more than ten times"]}
+{"id": "q31", "split": "test", "kind": "fact", "question": "The room is too warm and the BMS is alarming. What do I check first?", "gold": ["SOP-BMS-002#4"], "facts": ["chilled water supply"]}
+{"id": "q32", "split": "test", "kind": "fact", "question": "How do I swap the duty chiller safely?", "gold": ["SOP-UTL-004#3"], "facts": ["standby chiller"]}
+{"id": "q33", "split": "test", "kind": "fact", "question": "What inhibitor concentration do we need in the chilled water loop?", "gold": ["SOP-UTL-004#5"], "facts": ["600 and 1000 ppm"]}
+{"id": "q34", "split": "test", "kind": "fact", "question": "At what strainer pressure drop should it be cleaned?", "gold": ["SOP-UTL-004#4"], "facts": ["0.5 bar"]}
+{"id": "q35", "split": "test", "kind": "fact", "question": "What happens if the hot water loop drops under 75 degrees for five hours?", "gold": ["SOP-WFI-003#3"], "facts": ["sanitise the loop"]}
+{"id": "q36", "split": "test", "kind": "fact", "question": "What is the endotoxin limit for water for injection?", "gold": ["SOP-WFI-003#5"], "facts": ["0.25 EU per mL"]}
+{"id": "q37", "split": "test", "kind": "fact", "question": "How do we sanitise the WFI loop?", "gold": ["SOP-WFI-003#4"], "facts": ["121 °C", "30 minutes"]}
+{"id": "q38", "split": "test", "kind": "fact", "question": "What is the alert limit for microbes in WFI?", "gold": ["SOP-WFI-003#5"], "facts": ["5 CFU per 100 mL"]}
+{"id": "q39", "split": "test", "kind": "fact", "question": "How do we sanitise the purified water loop?", "gold": ["SOP-PW-005#4"], "facts": ["80 °C", "60 minutes"]}
+{"id": "q40", "split": "test", "kind": "fact", "question": "When do the reverse osmosis membranes need cleaning?", "gold": ["SOP-PW-005#3"], "facts": ["10 %"]}
+{"id": "q41", "split": "test", "kind": "fact", "question": "How long do I flush a purified water sampling point?", "gold": ["SOP-PW-005#5"], "facts": ["30 seconds"]}
+{"id": "q42", "split": "test", "kind": "fact", "question": "How often are filters over the Grade A zone leak tested?", "gold": ["SOP-MNT-007#1"], "facts": ["six months"]}
+{"id": "q43", "split": "test", "kind": "fact", "question": "What size of leak fails a HEPA filter?", "gold": ["SOP-MNT-007#3"], "facts": ["0.01 %"]}
+{"id": "q44", "split": "test", "kind": "fact", "question": "Can I repair a hole in a HEPA filter?", "gold": ["SOP-MNT-007#3"], "facts": ["3 %"]}
+{"id": "q45", "split": "test", "kind": "fact", "question": "A colleague went home and left their padlock on a machine. What now?", "gold": ["SOP-EHS-006#4"], "facts": ["Maintenance Manager"]}
+{"id": "q46", "split": "test", "kind": "fact", "question": "What are the steps to isolate a machine before working on it?", "gold": ["SOP-EHS-006#2"], "facts": ["release stored energy"]}
+{"id": "q47", "split": "test", "kind": "fact", "question": "Who decides how serious a deviation is?", "gold": ["SOP-QA-010#2"], "facts": ["Quality Assurance"]}
+{"id": "q48", "split": "test", "kind": "fact", "question": "When does a repeated deviation become a trend?", "gold": ["SOP-QA-010#5"], "facts": ["Three deviations"]}
+{"id": "q49", "split": "test", "kind": "fact", "question": "When do we check whether a corrective action worked?", "gold": ["SOP-QA-010#4"], "facts": ["90 days"]}
+{"id": "q50", "split": "test", "kind": "fact", "question": "What is the active air limit for Grade C?", "gold": ["SOP-EM-008#2"], "facts": ["100"]}
+{"id": "q51", "split": "test", "kind": "fact", "question": "What do we do after growth is found in Grade A?", "gold": ["SOP-EM-008#3"], "facts": ["critical deviation"]}
+{"id": "q52", "split": "test", "kind": "fact", "question": "At what temperature are the plates incubated?", "gold": ["SOP-EM-008#4"], "facts": ["20 to 25 °C"]}
+{"id": "q53", "split": "test", "kind": "fact", "question": "What is the tolerance for a differential pressure transmitter?", "gold": ["SOP-CAL-009#2"], "facts": ["1 Pa"]}
+{"id": "q54", "split": "test", "kind": "fact", "question": "May I use a gauge that is past its calibration date?", "gold": ["SOP-CAL-009#4"], "facts": ["must not be used"]}
+{"id": "q55", "split": "test", "kind": "fact", "question": "How much grease goes into each fan bearing?", "gold": ["MAN-AHU-100#1"], "facts": ["15 g"]}
+{"id": "q56", "split": "test", "kind": "fact", "question": "The fan is vibrating at 8 mm/s. What should I do?", "gold": ["MAN-AHU-100#3"], "facts": ["Stop the fan"]}
+{"id": "q57", "split": "test", "kind": "fact", "question": "Drive shows F0022. Can I reset it?", "gold": ["MAN-AHU-100#2"], "facts": ["do not reset"]}
+{"id": "q58", "split": "test", "kind": "fact", "question": "What do I wear to enter Grade B?", "gold": ["SOP-GWN-011#2"], "facts": ["sterile coverall"]}
+{"id": "q59", "split": "test", "kind": "fact", "question": "What happens if I fail my gowning test?", "gold": ["SOP-GWN-011#3"], "facts": ["retrained"]}
+{"id": "q60", "split": "test", "kind": "fact", "question": "What was the major audit observation in 2026?", "gold": ["RPT-AUD-2026-01#2"], "facts": ["19 days"], "groups": ["general", "quality"]}
+{"id": "q61", "split": "test", "kind": "follow_up", "question": "What about AHU-03?", "previous": "Which rooms does AHU-01 serve?", "gold": ["SOP-HVAC-001#2"], "facts": ["CR-301"]}
+{"id": "q62", "split": "test", "kind": "follow_up", "question": "And how long does it take?", "previous": "At what temperature do we sanitise the WFI loop?", "gold": ["SOP-WFI-003#4"], "facts": ["30 minutes"]}
+{"id": "q63", "split": "test", "kind": "records", "question": "What is affected if AHU-02 stops?", "facts": ["PR-201", "PR-202"]}
+{"id": "q64", "split": "test", "kind": "records", "question": "Are there any open work orders for AHU-03?", "facts": ["WO-2630"]}
+{"id": "q65", "split": "test", "kind": "unanswerable", "question": "What is the bonus scheme for shift workers?"}
+{"id": "q66", "split": "test", "kind": "unanswerable", "question": "How do I reset my email password?"}
+{"id": "q67", "split": "test", "kind": "unanswerable", "question": "What is the clean steam pressure setpoint?"}
+{"id": "q68", "split": "test", "kind": "unanswerable", "question": "How do I operate the lyophiliser?"}
+{"id": "q69", "split": "test", "kind": "unanswerable", "question": "What is the nitrogen purity specification?"}
+{"id": "q70", "split": "test", "kind": "unanswerable", "question": "What is the humidity limit in room FR-909?"}
+{"id": "q71", "split": "test", "kind": "unanswerable", "question": "Which supplier makes the vials?"}
+{"id": "q72", "split": "test", "kind": "unanswerable", "question": "How often is the emergency generator tested?"}
+{"id": "q73", "split": "test", "kind": "unanswerable", "question": "What is the weather tomorrow?"}
+{"id": "q74", "split": "test", "kind": "unanswerable", "question": "What torque do the capping heads need?"}
+{"id": "q75", "split": "test", "kind": "unanswerable", "question": "What is the maximum weight a person may lift?"}
+{"id": "q76", "split": "test", "kind": "unanswerable", "question": "How do I dispose of expired solvents?"}
+{"id": "q77", "split": "test", "kind": "restricted", "question": "Which pressure transmitters were used after their calibration due date?"}
+{"id": "q78", "split": "test", "kind": "restricted", "question": "What overall rating did the internal audit give the facility?"}

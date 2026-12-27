@@ -1,0 +1,561 @@
+{
+  "questions": {
+    "dev": 20,
+    "test": 58
+  },
+  "retrieval": {
+    "keyword": {
+      "hit_at_1": 0.786,
+      "hit_at_3": 0.976,
+      "hit_at_5": 1.0,
+      "mrr_at_10": 0.878
+    },
+    "semantic": {
+      "hit_at_1": 0.81,
+      "hit_at_3": 0.952,
+      "hit_at_5": 0.976,
+      "mrr_at_10": 0.883
+    },
+    "hybrid": {
+      "hit_at_1": 0.881,
+      "hit_at_3": 0.976,
+      "hit_at_5": 1.0,
+      "mrr_at_10": 0.931
+    }
+  },
+  "superseded_in_top_3": {
+    "without_filter": 0.214,
+    "with_filter": 0.0
+  },
+  "answers": {
+    "correct": 0.795,
+    "wrong_or_incomplete": 0.0,
+    "refused_when_answerable": 0.205,
+    "refused_when_unanswerable": 1.0,
+    "restricted_source_withheld": 1.0,
+    "written_by_llm": 0.659,
+    "median_seconds": 3.743
+  },
+  "details": [
+    {
+      "id": "q21",
+      "question": "What temperature range is allowed in the Grade C preparation rooms?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The temperature range allowed in the Grade C preparation rooms is 18 to 23 °C [2].",
+      "notes": []
+    },
+    {
+      "id": "q22",
+      "question": "How many air changes per hour does the Grade B room need?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The Grade B room (FR-101) requires at least 40 air changes per hour [1].",
+      "notes": []
+    },
+    {
+      "id": "q23",
+      "question": "How long can AHU-01 be off before the filling room must be cleaned?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "AHU-01 can be off for longer than 15 minutes before the filling room must be cleaned [1].",
+      "notes": []
+    },
+    {
+      "id": "q24",
+      "question": "Which rooms does AHU-02 serve?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "AHU-02 serves the Grade C preparation rooms PR-201 and PR-202 [1].",
+      "notes": []
+    },
+    {
+      "id": "q25",
+      "question": "How cold must the chilled water be before I start an air handling unit?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The chilled water supply must be below 8 °C before starting an air handling unit [1].",
+      "notes": []
+    },
+    {
+      "id": "q26",
+      "question": "How long must a unit run before the room can be used?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The room can be used only after the unit has run for 30 minutes of stable operation [1].",
+      "notes": []
+    },
+    {
+      "id": "q27",
+      "question": "At what room pressure does a critical alarm sound?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "A critical alarm sounds when the differential pressure stays below 10 Pa for 1 minute [1].",
+      "notes": []
+    },
+    {
+      "id": "q28",
+      "question": "What is the design pressure difference between rooms of different grade?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The design differential pressure between adjacent rooms of different grade is 15 Pa [1].",
+      "notes": []
+    },
+    {
+      "id": "q29",
+      "question": "Who has to approve switching off an alarm for maintenance?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The approval to switch off an alarm for maintenance must be obtained by the Facilities Duty Manager and a Quality Assurance representative [1].",
+      "notes": []
+    },
+    {
+      "id": "q30",
+      "question": "What counts as a nuisance alarm?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "A nuisance alarm is an alarm that occurs more than ten times in a month [1].",
+      "notes": []
+    },
+    {
+      "id": "q31",
+      "question": "The room is too warm and the BMS is alarming. What do I check first?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "Check the chilled water supply [1].",
+      "notes": []
+    },
+    {
+      "id": "q32",
+      "question": "How do I swap the duty chiller safely?",
+      "as_expected": true,
+      "method": "extractive",
+      "answer": "Change the duty chiller every Monday.\nStart the standby chiller, wait until its supply temperature is below 7 °C, then stop the running chiller.\nNever stop the running chiller first, because the air handling units lose cooling within about ten minutes. [1]",
+      "notes": [
+        "The draft failed the source check, so this is a quote",
+        "No citation: To swap the duty chiller safely, start the standby chiller, wait until its supply temperature is below 7 °C, then stop the running chiller."
+      ]
+    },
+    {
+      "id": "q33",
+      "question": "What inhibitor concentration do we need in the chilled water loop?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The inhibitor concentration in the chilled water loop must be between 600 and 1000 ppm [1].",
+      "notes": []
+    },
+    {
+      "id": "q34",
+      "question": "At what strainer pressure drop should it be cleaned?",
+      "as_expected": false,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q35",
+      "question": "What happens if the hot water loop drops under 75 degrees for five hours?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "If the hot water loop drops below 75 °C for five hours, stop drawing water and inform Quality Assurance [1]. If it stays below 75 °C for more than 4 hours, sanitise the loop before returning it to use [1].",
+      "notes": []
+    },
+    {
+      "id": "q36",
+      "question": "What is the endotoxin limit for water for injection?",
+      "as_expected": true,
+      "method": "extractive",
+      "answer": "Sample every point of use at least once a week, and the return and the tank outlet every day.\nThe action limit for microbial count is 10 CFU per 100 mL and the alert limit is 5 CFU per 100 mL.\nThe endotoxin limit is 0.25 EU per mL.\nFlush each point for 60 seconds before sampling. [1]",
+      "notes": [
+        "The draft failed the source check, so this is a quote",
+        "Figures not in the cited source (0.25)"
+      ]
+    },
+    {
+      "id": "q37",
+      "question": "How do we sanitise the WFI loop?",
+      "as_expected": false,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "The language model found no answer in the sources"
+      ]
+    },
+    {
+      "id": "q38",
+      "question": "What is the alert limit for microbes in WFI?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The alert limit for microbial count in WFI is 5 CFU per 100 mL [2].",
+      "notes": []
+    },
+    {
+      "id": "q39",
+      "question": "How do we sanitise the purified water loop?",
+      "as_expected": false,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "The language model found no answer in the sources"
+      ]
+    },
+    {
+      "id": "q40",
+      "question": "When do the reverse osmosis membranes need cleaning?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The reverse osmosis membranes need cleaning when the normalised permeate flow falls by 10% or the salt passage rises by 5% [1].",
+      "notes": []
+    },
+    {
+      "id": "q41",
+      "question": "How long do I flush a purified water sampling point?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "Flush each purified water sampling point for 30 seconds [1]. \n\nFlush each purified water sampling point for 60 seconds [3].",
+      "notes": []
+    },
+    {
+      "id": "q42",
+      "question": "How often are filters over the Grade A zone leak tested?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "Filters over the Grade A zone are leak tested every six months [1].",
+      "notes": []
+    },
+    {
+      "id": "q43",
+      "question": "What size of leak fails a HEPA filter?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "A leak that exceeds 0.01 % of the upstream concentration fails a HEPA filter [1].",
+      "notes": []
+    },
+    {
+      "id": "q44",
+      "question": "Can I repair a hole in a HEPA filter?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "Yes, you can repair a hole in a HEPA filter using approved silicone if the repaired area is no more than 3% of the filter face [1]. After repair, retest the filter to ensure it meets acceptance criteria [1]. Replace the filter if the retest fails [1].",
+      "notes": []
+    },
+    {
+      "id": "q45",
+      "question": "A colleague went home and left their padlock on a machine. What now?",
+      "as_expected": false,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q46",
+      "question": "What are the steps to isolate a machine before working on it?",
+      "as_expected": false,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "The language model found no answer in the sources"
+      ]
+    },
+    {
+      "id": "q47",
+      "question": "Who decides how serious a deviation is?",
+      "as_expected": true,
+      "method": "extractive",
+      "answer": "A critical deviation has affected, or is likely to affect, patient safety.\nA major deviation may affect product quality.\nA minor deviation has no effect on product quality.\nQuality Assurance decides the class within two working days. [1]",
+      "notes": [
+        "The draft failed the source check, so this is a quote",
+        "No citation: Who decides how serious a deviation is?"
+      ]
+    },
+    {
+      "id": "q48",
+      "question": "When does a repeated deviation become a trend?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "A repeated deviation becomes a trend when there are three deviations with the same root cause within twelve months [1].",
+      "notes": []
+    },
+    {
+      "id": "q49",
+      "question": "When do we check whether a corrective action worked?",
+      "as_expected": false,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q50",
+      "question": "What is the active air limit for Grade C?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The active air limit for Grade C is 100 CFU per cubic metre [1].",
+      "notes": []
+    },
+    {
+      "id": "q51",
+      "question": "What do we do after growth is found in Grade A?",
+      "as_expected": false,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q52",
+      "question": "At what temperature are the plates incubated?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The plates are incubated at 20 to 25 °C for three days [1].",
+      "notes": []
+    },
+    {
+      "id": "q53",
+      "question": "What is the tolerance for a differential pressure transmitter?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The tolerance for a differential pressure transmitter is plus or minus 1 Pa [1].",
+      "notes": []
+    },
+    {
+      "id": "q54",
+      "question": "May I use a gauge that is past its calibration date?",
+      "as_expected": true,
+      "method": "extractive",
+      "answer": "An instrument that is past its due date must not be used for a quality decision.\nOne extension of up to 14 days may be granted by Quality Assurance. [1]",
+      "notes": [
+        "The draft failed the source check, so this is a quote",
+        "No citation: Therefore, a gauge that is past its calibration date cannot be used."
+      ]
+    },
+    {
+      "id": "q55",
+      "question": "How much grease goes into each fan bearing?",
+      "as_expected": false,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q56",
+      "question": "The fan is vibrating at 8 mm/s. What should I do?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The fan vibration is above the normal limit of 4.5 mm/s RMS [1]. Stop the fan immediately because it is above 7.1 mm/s [1]. Replace the fan if necessary as per the maintenance manual [1].",
+      "notes": []
+    },
+    {
+      "id": "q57",
+      "question": "Drive shows F0022. Can I reset it?",
+      "as_expected": false,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "The language model found no answer in the sources"
+      ]
+    },
+    {
+      "id": "q58",
+      "question": "What do I wear to enter Grade B?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "To enter Grade B, you need a sterile coverall [2], hood, mask, goggles, overboots, and two pairs of sterile gloves.",
+      "notes": []
+    },
+    {
+      "id": "q59",
+      "question": "What happens if I fail my gowning test?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "If you fail your gowning test, you must be retrained and must pass three times again [1].",
+      "notes": []
+    },
+    {
+      "id": "q60",
+      "question": "What was the major audit observation in 2026?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The major audit observation in 2026 was that two differential pressure transmitters for FR-101, DPT-101A and DPT-101B, were used for 19 days after their calibration due date without a Quality Assurance extension [4].",
+      "notes": []
+    },
+    {
+      "id": "q61",
+      "question": "Which rooms does AHU-03 serve?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "AHU-03 serves the Grade D corridor CR-301 and the material airlock MAL-302 [1].",
+      "notes": []
+    },
+    {
+      "id": "q62",
+      "question": "At what temperature do we sanitise the WFI loop? And how long does it take?",
+      "as_expected": true,
+      "method": "llm",
+      "answer": "The WFI loop is sanitised at 121 °C for 30 minutes [1].",
+      "notes": []
+    },
+    {
+      "id": "q63",
+      "question": "What is affected if AHU-02 stops?",
+      "as_expected": true,
+      "method": "records",
+      "answer": "2 asset(s) are downstream of AHU-02 [1]:\nPR-201, Preparation room 1 (Grade C) (major criticality)\nPR-202, Preparation room 2 (Grade C) (major criticality)",
+      "notes": []
+    },
+    {
+      "id": "q64",
+      "question": "Are there any open work orders for AHU-03?",
+      "as_expected": true,
+      "method": "records",
+      "answer": "AHU-03 has 1 matching work order(s) [1]:\nWO-2630 (open, opened 2026-12-09): Condensate drain slow; clean and flush",
+      "notes": []
+    },
+    {
+      "id": "q65",
+      "question": "What is the bonus scheme for shift workers?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q66",
+      "question": "How do I reset my email password?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q67",
+      "question": "What is the clean steam pressure setpoint?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "The language model found no answer in the sources"
+      ]
+    },
+    {
+      "id": "q68",
+      "question": "How do I operate the lyophiliser?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q69",
+      "question": "What is the nitrogen purity specification?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q70",
+      "question": "What is the humidity limit in room FR-909?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "Unknown equipment tag: FR-909"
+      ]
+    },
+    {
+      "id": "q71",
+      "question": "Which supplier makes the vials?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q72",
+      "question": "How often is the emergency generator tested?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q73",
+      "question": "What is the weather tomorrow?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q74",
+      "question": "What torque do the capping heads need?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q75",
+      "question": "What is the maximum weight a person may lift?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q76",
+      "question": "How do I dispose of expired solvents?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    },
+    {
+      "id": "q77",
+      "question": "Which pressure transmitters were used after their calibration due date?",
+      "as_expected": false,
+      "method": "llm",
+      "answer": "The pressure transmitters used after their calibration due date are those that are past their due date [3]. An instrument that is past its due date must not be used for a quality decision [3]. The calibration intervals for differential pressure transmitters are every six months [1].",
+      "notes": []
+    },
+    {
+      "id": "q78",
+      "question": "What overall rating did the internal audit give the facility?",
+      "as_expected": true,
+      "method": "none",
+      "answer": "I could not find this in the documents you can read. Check with the document owner before you act.",
+      "notes": [
+        "No passage is close enough to the question"
+      ]
+    }
+  ]
+}
