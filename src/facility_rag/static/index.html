@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facility knowledge assistant</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: light dark; --line: light-dark(#cfd6d9, #3a4448); --muted: light-dark(#56646a, #9fb0b6);
+    --bg: light-dark(#f5f7f7, #14191b); --card: light-dark(#fff, #1c2326); --accent: light-dark(#0b6b75, #5cc3ce); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); font: 16px/1.55 system-ui, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .muted { color: var(--muted); font-size: .9rem; margin: 0; }
+  form { display: flex; gap: .5rem; margin: 1.5rem 0 .5rem; }
+  input { font: inherit; padding: .6rem .75rem; border: 1px solid var(--line); border-radius: 6px; background: var(--card); min-width: 0; }
+  #question { flex: 1; }
+  button { font: inherit; padding: .6rem 1.1rem; border: 0; border-radius: 6px; background: var(--accent); color: light-dark(#fff, #0c1213); cursor: pointer; }
+  button:disabled { opacity: .5; cursor: wait; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.25rem; margin-top: 1rem; }
+  article h2 { font-size: 1rem; margin: 0 0 .5rem; }
+  .answer { white-space: pre-line; margin: 0 0 .75rem; }
+  details { border-top: 1px solid var(--line); padding: .5rem 0; }
+  summary { cursor: pointer; }
+  blockquote { margin: .5rem 0 0; white-space: pre-wrap; color: var(--muted); font-size: .9rem; overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Facility knowledge assistant</h1>
+  <p class="muted">Answers come only from effective procedures that you may read. Open a source to check it before you act.</p>
+  <form id="form">
+    <input id="question" aria-label="Question" placeholder="What is the humidity limit in FR-101?" minlength="3" maxlength="500" required>
+    <button id="send">Ask</button>
+  </form>
+  <label class="muted">API key <input id="key" type="password" autocomplete="off"></label>
+  <section id="answers" aria-live="polite"></section>
+</main>
+<script>
+  const session = crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2).padEnd(12, "0");
+  const byId = (id) => document.getElementById(id);
+  const METHODS = { llm: "Written by a language model and checked against its sources", extractive: "Quoted from the sources",
+    records: "Read from the equipment register", none: "No answer given" };
+
+  // Document text is only ever set as text, never as HTML.
+  function add(parent, tag, text, className) {
+    const element = document.createElement(tag);
+    if (text) element.textContent = text;
+    if (className) element.className = className;
+    parent.append(element);
+    return element;
+  }
+
+  function show(question, answer) {
+    const card = document.createElement("article");
+    add(card, "h2", question);
+    add(card, "p", answer.text, "answer");
+    for (const c of answer.citations) {
+      const source = add(card, "details");
+      const revision = c.revision ? ` rev ${c.revision}` : "";
+      const page = c.page ? `, page ${c.page}` : "";
+      add(source, "summary", `[${c.number}] ${c.doc_id}${revision}, ${c.section}${page}`);
+      add(source, "blockquote", c.text);
+    }
+    add(card, "p", [METHODS[answer.method], ...answer.notes].join(". "), "muted");
+    byId("answers").prepend(card);
+  }
+
+  byId("form").addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const question = byId("question").value.trim();
+    byId("send").disabled = true;
+    try {
+      const headers = { "Content-Type": "application/json" };
+      if (byId("key").value) headers["X-API-Key"] = byId("key").value;
+      const response = await fetch("ask", { method: "POST", headers, body: JSON.stringify({ question, session }) });
+      const body = await response.json();
+      if (!response.ok) throw new Error(typeof body.detail === "string" ? body.detail : "The question was not accepted");
+      show(question, body);
+      byId("question").value = "";
+    } catch (error) {
+      show(question, { text: `Request failed: ${error.message}`, citations: [], notes: [], method: "none" });
+    } finally {
+      byId("send").disabled = false;
+      byId("question").focus();
+    }
+  });
+</script>
+</body>
+</html>
