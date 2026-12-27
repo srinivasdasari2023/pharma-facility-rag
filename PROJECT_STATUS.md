@@ -14,7 +14,7 @@
 | Load and speed | Not measured |
 | Use with real plant documents | Not tried |
 
-80 automated tests cover 93 % of the code, counting branches. They pass on Python 3.11 and 3.13.
+80 automated tests cover 93 % of the code, counting branches. They pass on Python 3.12 and 3.13.
 
 Known failures are listed in the [evaluation](docs/EVALUATION.md#known-failures), and planned work
 in the [roadmap](ROADMAP.md).
