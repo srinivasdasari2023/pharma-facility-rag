@@ -1,4 +1,4 @@
-FROM python:3.13-slim-trixie AS build
+FROM python:3.15-slim-trixie AS build
 RUN pip install --no-cache-dir uv==0.11.32
 WORKDIR /app
 ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy FACILITY_RAG_MODEL_DIR=/app/model
@@ -8,7 +8,7 @@ COPY src ./src
 RUN uv sync --frozen --no-dev --no-editable
 RUN .venv/bin/facility-rag fetch-model
 
-FROM python:3.13-slim-trixie
+FROM python:3.15-slim-trixie
 WORKDIR /app
 RUN useradd --create-home --uid 10001 app && mkdir /var/lib/facility-rag \
     && chown app /var/lib/facility-rag
