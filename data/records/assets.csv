@@ -1,0 +1,18 @@
+tag,description,asset_class,location,criticality
+CH-01,Water-cooled chiller 1,chiller,Plant room 1,major
+CH-02,Water-cooled chiller 2,chiller,Plant room 1,major
+CHWP-01,Chilled water pump 1,pump,Plant room 1,major
+AHU-01,Air handling unit for the filling room,air handling unit,Technical floor,critical
+AHU-02,Air handling unit for the preparation rooms,air handling unit,Technical floor,major
+AHU-03,Air handling unit for the corridor and airlock,air handling unit,Technical floor,minor
+FR-101,Filling room (Grade B),room,Sterile suite,critical
+PR-201,Preparation room 1 (Grade C),room,Sterile suite,major
+PR-202,Preparation room 2 (Grade C),room,Sterile suite,major
+CR-301,Corridor (Grade D),room,Sterile suite,minor
+MAL-302,Material airlock,room,Sterile suite,minor
+RO-01,Reverse osmosis unit,water treatment,Plant room 2,major
+EDI-01,Electrodeionisation unit,water treatment,Plant room 2,major
+TK-05,Purified water tank,tank,Plant room 2,major
+ST-01,Multi-effect still,water treatment,Plant room 2,critical
+TK-10,Water for injection tank,tank,Plant room 2,critical
+LP-01,Water for injection loop,piping,Sterile suite,critical

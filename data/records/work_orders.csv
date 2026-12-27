@@ -1,0 +1,6 @@
+work_order,tag,opened_on,closed_on,status,summary
+WO-2601,AHU-01,2026-08-03,2026-08-04,closed,Replaced matched set of supply fan belts
+WO-2617,AHU-01,2026-11-24,,open,Supply fan vibration trending up; 5.2 mm/s measured
+WO-2622,CH-02,2026-11-30,2026-12-01,closed,Cleaned strainer after low flow trip
+WO-2630,AHU-03,2026-12-09,,open,Condensate drain slow; clean and flush
+WO-2634,LP-01,2026-12-14,2026-12-15,closed,Replaced return temperature sensor
